@@ -1,0 +1,3 @@
+com\projet\controller\LoginServlet.class
+com\projet\database\DBConnection.class
+com\projet\controller\RegisterServlet.class
